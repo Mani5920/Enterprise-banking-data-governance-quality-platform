@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    "core_banking.accounts",
+    "core_banking.transactions",
+    "stg_accounts",
+    "reconciliation_report",
+    "data_quality_dashboard"
+  ],
+  "edges": [
+    [
+      "core_banking.accounts",
+      "stg_accounts"
+    ],
+    [
+      "stg_accounts",
+      "reconciliation_report"
+    ],
+    [
+      "core_banking.transactions",
+      "reconciliation_report"
+    ],
+    [
+      "reconciliation_report",
+      "data_quality_dashboard"
+    ]
+  ]
+}

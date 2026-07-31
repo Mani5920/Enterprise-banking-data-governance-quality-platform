@@ -1,0 +1,9 @@
+[project]
+name = "03-enterprise-banking-data-governance-quality-platform"
+version = "0.1.0"
+description = "A synthetic banking governance platform for reconciliation, critical data elements, data quality scoring, metadata and lineage."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
